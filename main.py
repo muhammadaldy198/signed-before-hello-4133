@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Put the graded commit line where the sandbox reads it."""
+"""Place the graded commit line where the sandbox reads it."""
 
 from pathlib import Path
 

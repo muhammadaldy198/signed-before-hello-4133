@@ -6,7 +6,7 @@
 
 A tiny Python program lives here. Run it and one commit-message sentence lands in the file the grader reads, plain text and nothing else. It takes no arguments and needs no network.
 
-The purpose stays inside the graded words: every midnight diff is signed for calmer mornings, and sorry now clocks in before hello. That ordering is the joke, so the wording stays short.
+The purpose stays inside the graded words: each midnight diff gets signed for calmer mornings, and sorry now clocks in before hello. That ordering is the joke, so the wording stays short.
 
 The gate test re-reads the shipped sentence and checks it against the brief before anyone trusts the output file the grader opens later.
 
